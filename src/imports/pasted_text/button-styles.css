@@ -1,0 +1,1771 @@
+/* Type=bg, State=Selected, Additional=Icon, Size=14px */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 12px 16px;
+gap: 4px;
+
+position: absolute;
+width: 75px;
+height: 42px;
+left: 698px;
+top: 495px;
+
+background: linear-gradient(235.08deg, #29292A -76.54%, #121213 104.89%);
+/* shadow/dark/3-right */
+box-shadow: 5px 0px 12px 1px rgba(0, 0, 0, 0.4), inset 0px 0px 2px rgba(255, 255, 255, 0.05);
+border-radius: 0px;
+
+
+/* Container */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 0px;
+gap: 4px;
+
+width: 43px;
+height: 21px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Button-Text */
+
+width: 23px;
+height: 21px;
+
+/* Subtitle6, medium 14 */
+font-family: 'TT Turns';
+font-style: normal;
+font-weight: 500;
+font-size: 14px;
+line-height: 21px;
+/* identical to box height, or 150% */
+display: flex;
+align-items: center;
+text-align: center;
+font-feature-settings: 'tnum' on, 'lnum' on;
+
+color: #F4D9BB;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* f-dropdown */
+
+width: 16px;
+height: 16px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Group 2 */
+
+position: absolute;
+left: 23.34%;
+right: 23.33%;
+top: 41.67%;
+bottom: 31.67%;
+
+
+
+/* Union */
+
+position: absolute;
+left: 23.35%;
+right: 49.98%;
+top: 41.67%;
+bottom: 5%;
+
+background: #7A7A7B;
+transform: rotate(90deg);
+
+
+/* Rectangle 41482 */
+
+position: absolute;
+left: 23.36%;
+right: 38.93%;
+top: 15%;
+bottom: 47.29%;
+
+background: #747474;
+transform: rotate(45deg);
+
+
+/* Ellipse 6312 */
+
+display: none;
+width: 4px;
+height: 4px;
+
+background: #FF5370;
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+
+/* Icon */
+
+display: none;
+width: 12px;
+height: 12px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Badge 12 */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 0px 6px;
+
+display: none;
+width: 15px;
+height: 12px;
+
+background: #FF5370;
+border-radius: 28px;
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+
+/* Type=bg, State=Selected, Additional=Icon, Size=12px */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 0px 12px;
+gap: 2px;
+
+position: absolute;
+width: 61px;
+height: 32px;
+left: 698px;
+top: 451px;
+
+background: linear-gradient(235.08deg, #29292A -76.54%, #121213 104.89%);
+/* shadow/dark/3-right */
+box-shadow: 5px 0px 12px 1px rgba(0, 0, 0, 0.4), inset 0px 0px 2px rgba(255, 255, 255, 0.05);
+border-radius: 0px;
+
+
+/* Container */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 0px;
+gap: 2px;
+
+width: 37px;
+height: 18px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Button-Text */
+
+width: 19px;
+height: 18px;
+
+/* Subtitle7, medium 12 */
+font-family: 'TT Turns';
+font-style: normal;
+font-weight: 500;
+font-size: 12px;
+line-height: 18px;
+/* identical to box height, or 150% */
+display: flex;
+align-items: center;
+text-align: center;
+font-feature-settings: 'tnum' on, 'lnum' on;
+
+color: #F4D9BB;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* f-dropdown */
+
+width: 16px;
+height: 16px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Group 2 */
+
+position: absolute;
+left: 23.34%;
+right: 23.33%;
+top: 41.67%;
+bottom: 31.67%;
+
+
+
+/* Union */
+
+position: absolute;
+left: 23.35%;
+right: 49.98%;
+top: 41.67%;
+bottom: 5%;
+
+background: #7A7A7B;
+transform: rotate(90deg);
+
+
+/* Rectangle 41482 */
+
+position: absolute;
+left: 23.36%;
+right: 38.93%;
+top: 15%;
+bottom: 47.29%;
+
+background: #747474;
+transform: rotate(45deg);
+
+
+/* Ellipse 6312 */
+
+display: none;
+width: 4px;
+height: 4px;
+
+background: #FF5370;
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+
+/* Icon */
+
+display: none;
+width: 12px;
+height: 12px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Badge 12 */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 0px 6px;
+
+display: none;
+width: 15px;
+height: 12px;
+
+background: #FF5370;
+border-radius: 28px;
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+
+/* Type=bg, State=default, Additional=Icon, Size=14px */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 8px 16px;
+
+position: absolute;
+width: 115px;
+height: 42px;
+left: 828px;
+top: 495px;
+
+
+
+/* Container */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 0px;
+gap: 4px;
+
+width: 83px;
+height: 21px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Text */
+
+width: 63px;
+height: 21px;
+
+/* Body2, regular 14 */
+font-family: 'TT Turns';
+font-style: normal;
+font-weight: 400;
+font-size: 14px;
+line-height: 21px;
+/* identical to box height, or 150% */
+font-feature-settings: 'tnum' on, 'lnum' on;
+
+color: #7A7A7B;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* f-dropdown */
+
+width: 16px;
+height: 16px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Group 2 */
+
+position: absolute;
+left: 23.34%;
+right: 23.33%;
+top: 41.67%;
+bottom: 31.67%;
+
+
+
+/* Union */
+
+position: absolute;
+left: 23.35%;
+right: 49.98%;
+top: 41.67%;
+bottom: 5%;
+
+background: #7A7A7B;
+transform: rotate(90deg);
+
+
+/* Rectangle 41482 */
+
+position: absolute;
+left: 23.36%;
+right: 38.93%;
+top: 15%;
+bottom: 47.29%;
+
+background: #747474;
+transform: rotate(45deg);
+
+
+/* Ellipse 6312 */
+
+display: none;
+width: 4px;
+height: 4px;
+
+background: #FF5370;
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+
+/* Icon */
+
+display: none;
+width: 12px;
+height: 12px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Badge 12 */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 0px 6px;
+
+display: none;
+width: 15px;
+height: 12px;
+
+background: #FF5370;
+border-radius: 28px;
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+
+/* Type=bg, State=default, Additional=Icon, Size=12px */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 0px 8px;
+gap: 2px;
+
+position: absolute;
+width: 88px;
+height: 32px;
+left: 828px;
+top: 451px;
+
+
+
+/* Container */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 0px;
+gap: 2px;
+
+width: 72px;
+height: 18px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Text */
+
+width: 54px;
+height: 18px;
+
+/* Caption1, regular 12 */
+font-family: 'TT Turns';
+font-style: normal;
+font-weight: 400;
+font-size: 12px;
+line-height: 18px;
+/* identical to box height, or 150% */
+font-feature-settings: 'tnum' on, 'lnum' on;
+
+color: #7A7A7B;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* f-dropdown */
+
+width: 16px;
+height: 16px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Group 2 */
+
+position: absolute;
+left: 23.34%;
+right: 23.33%;
+top: 41.67%;
+bottom: 31.67%;
+
+
+
+/* Union */
+
+position: absolute;
+left: 23.35%;
+right: 49.98%;
+top: 41.67%;
+bottom: 5%;
+
+background: #7A7A7B;
+transform: rotate(90deg);
+
+
+/* Rectangle 41482 */
+
+position: absolute;
+left: 23.36%;
+right: 38.93%;
+top: 15%;
+bottom: 47.29%;
+
+background: #747474;
+transform: rotate(45deg);
+
+
+/* Ellipse 6312 */
+
+display: none;
+width: 4px;
+height: 4px;
+
+background: #FF5370;
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+
+/* Icon */
+
+display: none;
+width: 12px;
+height: 12px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Badge 12 */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 0px 6px;
+
+display: none;
+width: 15px;
+height: 12px;
+
+background: #FF5370;
+border-radius: 28px;
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+
+/* Type=bg, State=disable, Additional=None, Size=14px */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 8px 16px;
+
+position: absolute;
+width: 95px;
+height: 42px;
+left: 1251px;
+top: 495px;
+
+
+
+/* Container */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 0px;
+gap: 4px;
+
+width: 63px;
+height: 21px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Text */
+
+width: 63px;
+height: 21px;
+
+/* Body2, regular 14 */
+font-family: 'TT Turns';
+font-style: normal;
+font-weight: 400;
+font-size: 14px;
+line-height: 21px;
+/* identical to box height, or 150% */
+font-feature-settings: 'tnum' on, 'lnum' on;
+
+color: #666667;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* f-dropdown */
+
+display: none;
+width: 16px;
+height: 16px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Ellipse 6312 */
+
+display: none;
+width: 4px;
+height: 4px;
+
+background: #FF5370;
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+
+/* Icon */
+
+display: none;
+width: 12px;
+height: 12px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Badge 12 */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 0px 6px;
+
+display: none;
+width: 15px;
+height: 12px;
+
+background: #FF5370;
+border-radius: 28px;
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+
+/* Type=bg, State=disable, Additional=None, Size=12px */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 0px 8px;
+
+position: absolute;
+width: 70px;
+height: 32px;
+left: 1251px;
+top: 451px;
+
+
+
+/* Container */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 0px;
+gap: 4px;
+
+width: 54px;
+height: 18px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Text */
+
+width: 54px;
+height: 18px;
+
+/* Caption1, regular 12 */
+font-family: 'TT Turns';
+font-style: normal;
+font-weight: 400;
+font-size: 12px;
+line-height: 18px;
+/* identical to box height, or 150% */
+font-feature-settings: 'tnum' on, 'lnum' on;
+
+color: #666667;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* f-dropdown */
+
+display: none;
+width: 16px;
+height: 16px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Ellipse 6312 */
+
+display: none;
+width: 4px;
+height: 4px;
+
+background: #FF5370;
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+
+/* Icon */
+
+display: none;
+width: 12px;
+height: 12px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Badge 12 */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 0px 6px;
+
+display: none;
+width: 15px;
+height: 12px;
+
+background: #FF5370;
+border-radius: 28px;
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+
+/* Type=bg, State=hover, Additional=Icon, Size=14px */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 8px 16px;
+
+position: absolute;
+width: 138px;
+height: 42px;
+left: 958px;
+top: 495px;
+
+
+
+/* Container */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 0px;
+gap: 4px;
+
+width: 106px;
+height: 21px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Frame 2121317511 */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: flex-start;
+padding: 0px;
+
+width: 67px;
+height: 21px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Text */
+
+width: 63px;
+height: 21px;
+
+/* Body2, regular 14 */
+font-family: 'TT Turns';
+font-style: normal;
+font-weight: 400;
+font-size: 14px;
+line-height: 21px;
+/* identical to box height, or 150% */
+font-feature-settings: 'tnum' on, 'lnum' on;
+
+color: #FFFFFF;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Ellipse 6313 */
+
+width: 4px;
+height: 4px;
+
+background: #FF5370;
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* f-dropdown */
+
+width: 16px;
+height: 16px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Group 2 */
+
+position: absolute;
+left: 23.34%;
+right: 23.33%;
+top: 41.67%;
+bottom: 31.67%;
+
+
+
+/* Union */
+
+position: absolute;
+left: 23.35%;
+right: 49.98%;
+top: 41.67%;
+bottom: 5%;
+
+background: #7A7A7B;
+transform: rotate(90deg);
+
+
+/* Rectangle 41482 */
+
+position: absolute;
+left: 23.36%;
+right: 38.93%;
+top: 15%;
+bottom: 47.29%;
+
+background: #747474;
+transform: rotate(45deg);
+
+
+/* Badge 12 */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 0px 6px;
+
+width: 15px;
+height: 12px;
+
+background: #FF5370;
+border-radius: 28px;
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+
+/* 1 */
+
+width: 7px;
+height: 16px;
+
+/* Caption3, regular 10 */
+font-family: 'TT Turns';
+font-style: normal;
+font-weight: 400;
+font-size: 10px;
+line-height: 16px;
+/* identical to box height, or 160% */
+text-align: center;
+font-feature-settings: 'tnum' on, 'lnum' on;
+
+color: #121213;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Ellipse 6312 */
+
+display: none;
+width: 4px;
+height: 4px;
+
+background: #FF5370;
+
+/* Inside auto layout */
+flex: none;
+order: 3;
+flex-grow: 0;
+
+
+/* Icon */
+
+display: none;
+width: 12px;
+height: 12px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Badge 12 */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 0px 6px;
+
+display: none;
+width: 15px;
+height: 12px;
+
+background: #FF5370;
+border-radius: 28px;
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+
+/* Type=bg, State=hover, Additional=Icon, Size=12px */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 0px 8px;
+gap: 2px;
+
+position: absolute;
+width: 109px;
+height: 32px;
+left: 958px;
+top: 451px;
+
+
+
+/* Container */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 0px;
+gap: 2px;
+
+width: 93px;
+height: 18px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Frame 2121317511 */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: flex-start;
+padding: 0px;
+
+width: 58px;
+height: 18px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Text */
+
+width: 54px;
+height: 18px;
+
+/* Caption1, regular 12 */
+font-family: 'TT Turns';
+font-style: normal;
+font-weight: 400;
+font-size: 12px;
+line-height: 18px;
+/* identical to box height, or 150% */
+font-feature-settings: 'tnum' on, 'lnum' on;
+
+color: #FFFFFF;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Ellipse 6313 */
+
+width: 4px;
+height: 4px;
+
+background: #FF5370;
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* f-dropdown */
+
+width: 16px;
+height: 16px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Group 2 */
+
+position: absolute;
+left: 23.34%;
+right: 23.33%;
+top: 41.67%;
+bottom: 31.67%;
+
+
+
+/* Union */
+
+position: absolute;
+left: 23.35%;
+right: 49.98%;
+top: 41.67%;
+bottom: 5%;
+
+background: #7A7A7B;
+transform: rotate(90deg);
+
+
+/* Rectangle 41482 */
+
+position: absolute;
+left: 23.36%;
+right: 38.93%;
+top: 15%;
+bottom: 47.29%;
+
+background: #747474;
+transform: rotate(45deg);
+
+
+/* Badge 12 */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 0px 6px;
+
+width: 15px;
+height: 12px;
+
+background: #FF5370;
+border-radius: 28px;
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+
+/* 1 */
+
+width: 7px;
+height: 16px;
+
+/* Caption3, regular 10 */
+font-family: 'TT Turns';
+font-style: normal;
+font-weight: 400;
+font-size: 10px;
+line-height: 16px;
+/* identical to box height, or 160% */
+text-align: center;
+font-feature-settings: 'tnum' on, 'lnum' on;
+
+color: #121213;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Ellipse 6312 */
+
+display: none;
+width: 4px;
+height: 4px;
+
+background: #FF5370;
+
+/* Inside auto layout */
+flex: none;
+order: 3;
+flex-grow: 0;
+
+
+/* Icon */
+
+display: none;
+width: 12px;
+height: 12px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Badge 12 */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 0px 6px;
+
+display: none;
+width: 15px;
+height: 12px;
+
+background: #FF5370;
+border-radius: 28px;
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+
+/* Type=bg, State=hover, Additional=move, Size=14px */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 8px 16px;
+
+position: absolute;
+width: 115px;
+height: 42px;
+left: 1112px;
+top: 495px;
+
+
+
+/* Container */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 0px;
+gap: 4px;
+
+width: 83px;
+height: 21px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Frame 2121317511 */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: flex-start;
+padding: 0px;
+
+width: 63px;
+height: 21px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Text */
+
+width: 63px;
+height: 21px;
+
+/* Body2, regular 14 */
+font-family: 'TT Turns';
+font-style: normal;
+font-weight: 400;
+font-size: 14px;
+line-height: 21px;
+/* identical to box height, or 150% */
+font-feature-settings: 'tnum' on, 'lnum' on;
+
+color: #FFFFFF;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Ellipse 6313 */
+
+display: none;
+width: 4px;
+height: 4px;
+
+background: #FF5370;
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* icons/I-sort */
+
+width: 16px;
+height: 16px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Union */
+
+position: absolute;
+width: 10.67px;
+height: 8px;
+left: 4px;
+top: calc(50% - 8px/2 - 2px);
+
+background: #FFFFFF;
+
+
+/* Union */
+
+position: absolute;
+left: 25%;
+right: 8.33%;
+top: 12.5%;
+bottom: 79.17%;
+
+background: #151515;
+
+
+/* Union */
+
+position: absolute;
+left: 25%;
+right: 8.33%;
+top: 33.33%;
+bottom: 58.33%;
+
+background: #151515;
+
+
+/* Union */
+
+position: absolute;
+left: 25%;
+right: 8.33%;
+top: 54.17%;
+bottom: 37.5%;
+
+background: #151515;
+
+
+/* Badge 12 */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 0px 6px;
+
+display: none;
+width: 15px;
+height: 12px;
+
+background: #FF5370;
+border-radius: 28px;
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+
+/* Ellipse 6312 */
+
+display: none;
+width: 4px;
+height: 4px;
+
+background: #FF5370;
+
+/* Inside auto layout */
+flex: none;
+order: 3;
+flex-grow: 0;
+
+
+/* Icon */
+
+display: none;
+width: 12px;
+height: 12px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Badge 12 */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 0px 6px;
+
+display: none;
+width: 15px;
+height: 12px;
+
+background: #FF5370;
+border-radius: 28px;
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+
+/* Type=bg, State=hover, Additional=move, Size=12px */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 0px 8px;
+gap: 2px;
+
+position: absolute;
+width: 88px;
+height: 32px;
+left: 1112px;
+top: 451px;
+
+
+
+/* Container */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 0px;
+gap: 2px;
+
+width: 72px;
+height: 18px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Frame 2121317511 */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: flex-start;
+padding: 0px;
+
+width: 54px;
+height: 18px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Text */
+
+width: 54px;
+height: 18px;
+
+/* Caption1, regular 12 */
+font-family: 'TT Turns';
+font-style: normal;
+font-weight: 400;
+font-size: 12px;
+line-height: 18px;
+/* identical to box height, or 150% */
+font-feature-settings: 'tnum' on, 'lnum' on;
+
+color: #FFFFFF;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Ellipse 6313 */
+
+display: none;
+width: 4px;
+height: 4px;
+
+background: #FF5370;
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* icons/I-sort */
+
+width: 16px;
+height: 16px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Union */
+
+position: absolute;
+width: 10.67px;
+height: 8px;
+left: 4px;
+top: calc(50% - 8px/2 - 2px);
+
+background: #FFFFFF;
+
+
+/* Union */
+
+position: absolute;
+left: 25%;
+right: 8.33%;
+top: 12.5%;
+bottom: 79.17%;
+
+background: #151515;
+
+
+/* Union */
+
+position: absolute;
+left: 25%;
+right: 8.33%;
+top: 33.33%;
+bottom: 58.33%;
+
+background: #151515;
+
+
+/* Union */
+
+position: absolute;
+left: 25%;
+right: 8.33%;
+top: 54.17%;
+bottom: 37.5%;
+
+background: #151515;
+
+
+/* Badge 12 */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 0px 6px;
+
+display: none;
+width: 15px;
+height: 12px;
+
+background: #FF5370;
+border-radius: 28px;
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+
+/* Ellipse 6312 */
+
+display: none;
+width: 4px;
+height: 4px;
+
+background: #FF5370;
+
+/* Inside auto layout */
+flex: none;
+order: 3;
+flex-grow: 0;
+
+
+/* Icon */
+
+display: none;
+width: 12px;
+height: 12px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Badge 12 */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 0px 6px;
+
+display: none;
+width: 15px;
+height: 12px;
+
+background: #FF5370;
+border-radius: 28px;
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+flex-grow: 0;

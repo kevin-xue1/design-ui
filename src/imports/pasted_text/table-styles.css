@@ -1,0 +1,773 @@
+/* table-header */
+
+box-sizing: border-box;
+
+position: absolute;
+width: 895px;
+height: 232px;
+left: 331px;
+top: 754px;
+
+border: 1px dashed #9747FF;
+border-radius: 5px;
+
+
+/* type=action, size=42 */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: flex-end;
+align-items: center;
+padding: 10px 0px 11px 12px;
+
+position: absolute;
+width: 120px;
+min-width: 60px;
+height: 42px;
+left: 726px;
+top: 144px;
+
+
+
+/* Action */
+
+width: 108px;
+height: 21px;
+
+/* Subtitle6, medium 14 */
+font-family: 'TT Turns';
+font-style: normal;
+font-weight: 500;
+font-size: 14px;
+line-height: 21px;
+/* identical to box height, or 150% */
+text-align: right;
+font-feature-settings: 'tnum' on, 'lnum' on;
+
+color: #E6BC8B;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 1;
+
+
+/* type=last, size=42 */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: flex-end;
+align-items: center;
+padding: 10px 0px 11px 12px;
+
+position: absolute;
+width: 120px;
+min-width: 60px;
+height: 42px;
+left: 587px;
+top: 144px;
+
+
+
+/* Title */
+
+width: 108px;
+height: 21px;
+
+/* Body2, regular 14 */
+font-family: 'TT Turns';
+font-style: normal;
+font-weight: 400;
+font-size: 14px;
+line-height: 21px;
+/* identical to box height, or 150% */
+text-align: right;
+font-feature-settings: 'tnum' on, 'lnum' on;
+
+color: #7A7A7B;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 1;
+
+
+/* type=tooltip sort, size=42 */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 10px 12px 11px 0px;
+gap: 2px;
+
+position: absolute;
+width: 120px;
+min-width: 60px;
+height: 42px;
+left: 448px;
+top: 144px;
+
+
+
+/* DottedTextLink */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+
+width: 27px;
+height: 21px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Label */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+
+width: 27px;
+height: 21px;
+
+border-bottom: 1px dashed #3B3B3C;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Title */
+
+width: 27px;
+height: 21px;
+
+/* Body2, regular 14 */
+font-family: 'TT Turns';
+font-style: normal;
+font-weight: 400;
+font-size: 14px;
+line-height: 21px;
+/* identical to box height, or 150% */
+font-feature-settings: 'tnum' on, 'lnum' on;
+
+color: #7A7A7B;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* icons/b-sorting */
+
+width: 10px;
+height: 10px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Vector */
+
+position: absolute;
+height: 7.29px;
+left: 20.82%;
+right: 20.85%;
+top: calc(50% - 7.29px/2 - 0px);
+
+background: #7A7A7B;
+
+
+/* type=tooltip, size=42 */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 10px 12px 11px 0px;
+
+position: absolute;
+width: 120px;
+min-width: 60px;
+height: 42px;
+left: 309px;
+top: 144px;
+
+
+
+/* DottedTextLink */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+
+width: 27px;
+height: 21px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Label */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+
+width: 27px;
+height: 21px;
+
+border-bottom: 1px dashed #3B3B3C;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Title */
+
+width: 27px;
+height: 21px;
+
+/* Body2, regular 14 */
+font-family: 'TT Turns';
+font-style: normal;
+font-weight: 400;
+font-size: 14px;
+line-height: 21px;
+/* identical to box height, or 150% */
+font-feature-settings: 'tnum' on, 'lnum' on;
+
+color: #7A7A7B;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* type=sort, size=42 */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 10px 12px 11px 0px;
+
+position: absolute;
+width: 120px;
+min-width: 60px;
+height: 42px;
+left: 170px;
+top: 144px;
+
+
+
+/* Title */
+
+width: 27px;
+height: 21px;
+
+/* Body2, regular 14 */
+font-family: 'TT Turns';
+font-style: normal;
+font-weight: 400;
+font-size: 14px;
+line-height: 21px;
+/* identical to box height, or 150% */
+font-feature-settings: 'tnum' on, 'lnum' on;
+
+color: #7A7A7B;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* icons/b-sorting */
+
+width: 10px;
+height: 10px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Vector */
+
+position: absolute;
+height: 7.29px;
+left: 20.82%;
+right: 20.85%;
+top: calc(50% - 7.29px/2 - 0px);
+
+background: #7A7A7B;
+
+
+/* type=default, size=42 */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 10px 12px 11px 0px;
+
+position: absolute;
+width: 120px;
+min-width: 60px;
+height: 42px;
+left: 31px;
+top: 144px;
+
+
+
+/* Title */
+
+width: 108px;
+height: 21px;
+
+/* Body2, regular 14 */
+font-family: 'TT Turns';
+font-style: normal;
+font-weight: 400;
+font-size: 14px;
+line-height: 21px;
+/* identical to box height, or 150% */
+font-feature-settings: 'tnum' on, 'lnum' on;
+
+color: #7A7A7B;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 1;
+
+
+/* type=action, size=32 */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: flex-end;
+align-items: center;
+padding: 7px 0px 7px 12px;
+
+position: absolute;
+width: 120px;
+min-width: 60px;
+height: 32px;
+left: 727px;
+top: 44px;
+
+
+
+/* Action */
+
+width: 108px;
+height: 18px;
+
+/* Subtitle7, medium 12 */
+font-family: 'TT Turns';
+font-style: normal;
+font-weight: 500;
+font-size: 12px;
+line-height: 18px;
+/* identical to box height, or 150% */
+text-align: right;
+font-feature-settings: 'tnum' on, 'lnum' on;
+
+color: #E6BC8B;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 1;
+
+
+/* type=last, size=32 */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: flex-end;
+align-items: center;
+padding: 7px 0px 7px 12px;
+
+position: absolute;
+width: 120px;
+min-width: 60px;
+height: 32px;
+left: 588px;
+top: 44px;
+
+
+
+/* Title */
+
+width: 108px;
+height: 18px;
+
+/* Caption1, regular 12 */
+font-family: 'TT Turns';
+font-style: normal;
+font-weight: 400;
+font-size: 12px;
+line-height: 18px;
+/* identical to box height, or 150% */
+text-align: right;
+font-feature-settings: 'tnum' on, 'lnum' on;
+
+color: #7A7A7B;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 1;
+
+
+/* type=tooltip sort, size=32 */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 7px 12px 7px 0px;
+gap: 2px;
+
+position: absolute;
+width: 120px;
+min-width: 60px;
+height: 32px;
+left: 449px;
+top: 44px;
+
+
+
+/* DottedTextLink */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+
+width: 23px;
+height: 18px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Label */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+
+width: 23px;
+height: 18px;
+
+border-bottom: 1px dashed #3B3B3C;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* View more */
+
+width: 23px;
+height: 18px;
+
+/* Caption1, regular 12 */
+font-family: 'TT Turns';
+font-style: normal;
+font-weight: 400;
+font-size: 12px;
+line-height: 18px;
+/* identical to box height, or 150% */
+display: flex;
+align-items: center;
+font-feature-settings: 'tnum' on, 'lnum' on;
+
+color: #7A7A7B;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* icons/b-sorting */
+
+width: 10px;
+height: 10px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Vector */
+
+position: absolute;
+height: 7.29px;
+left: 20.82%;
+right: 20.85%;
+top: calc(50% - 7.29px/2 - 0px);
+
+background: #7A7A7B;
+
+
+/* type=tooltip, size=32 */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 7px 12px 7px 0px;
+
+position: absolute;
+width: 120px;
+min-width: 60px;
+height: 32px;
+left: 310px;
+top: 44px;
+
+
+
+/* DottedTextLink */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+
+width: 23px;
+height: 18px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Label */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+
+width: 23px;
+height: 18px;
+
+border-bottom: 1px dashed #3B3B3C;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* View more */
+
+width: 23px;
+height: 18px;
+
+/* Caption1, regular 12 */
+font-family: 'TT Turns';
+font-style: normal;
+font-weight: 400;
+font-size: 12px;
+line-height: 18px;
+/* identical to box height, or 150% */
+display: flex;
+align-items: center;
+font-feature-settings: 'tnum' on, 'lnum' on;
+
+color: #7A7A7B;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* type=sort, size=32 */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 7px 12px 7px 0px;
+
+position: absolute;
+width: 120px;
+min-width: 60px;
+height: 32px;
+left: 171px;
+top: 44px;
+
+
+
+/* Frame 6 */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 0px;
+gap: 2px;
+
+width: 35px;
+height: 18px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Title */
+
+width: 23px;
+height: 18px;
+
+/* Caption1, regular 12 */
+font-family: 'TT Turns';
+font-style: normal;
+font-weight: 400;
+font-size: 12px;
+line-height: 18px;
+/* identical to box height, or 150% */
+font-feature-settings: 'tnum' on, 'lnum' on;
+
+color: #7A7A7B;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* icons/b-sorting */
+
+width: 10px;
+height: 10px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Vector */
+
+position: absolute;
+height: 7.29px;
+left: 20.82%;
+right: 20.85%;
+top: calc(50% - 7.29px/2 - 0px);
+
+background: #7A7A7B;
+
+
+/* type=default, size=32 */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 7px 12px 7px 0px;
+
+position: absolute;
+width: 120px;
+min-width: 60px;
+height: 32px;
+left: 32px;
+top: 44px;
+
+
+
+/* Title */
+
+width: 108px;
+height: 18px;
+
+/* Caption1, regular 12 */
+font-family: 'TT Turns';
+font-style: normal;
+font-weight: 400;
+font-size: 12px;
+line-height: 18px;
+/* identical to box height, or 150% */
+font-feature-settings: 'tnum' on, 'lnum' on;
+
+color: #7A7A7B;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 1;

@@ -1,0 +1,4 @@
+import React from 'react';
+
+export function Logo38(props: React.SVGProps<SVGSVGElement>) {
+  return (

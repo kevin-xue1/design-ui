@@ -1,0 +1,108 @@
+/* Property 1=bg spot, status=default */
+
+position: absolute;
+width: 4px;
+height: 4px;
+left: 24px;
+top: 67px;
+
+background: #383839;
+border-radius: 4px;
+
+
+/* Property 1=bg spot, status=pressed */
+
+position: absolute;
+width: 4px;
+height: 4px;
+left: 87.51px;
+top: 67.44px;
+
+background: #F4D9BB;
+border-radius: 4px;
+
+
+/* Property 1=spot,status=default */
+
+position: absolute;
+width: 12px;
+height: 12px;
+left: 205px;
+top: 63px;
+
+/* Button
+
+Brand
+*/
+background: linear-gradient(278.03deg, #FFEDCE 0.01%, #F0CBA4 84.78%);
+border-radius: 20px;
+
+
+/* Property 1=spot, status=hover */
+
+box-sizing: border-box;
+
+position: absolute;
+width: 12px;
+height: 12px;
+left: 301px;
+top: 63px;
+
+/* Button-hover
+
+Main button
+*/
+background: linear-gradient(278.03deg, #FFFFFF 0.01%, #FFEDCE 84.78%);
+border: 1px solid #F4D9BB;
+border-radius: 20px;
+
+
+/* Ellipse 6315 */
+
+position: absolute;
+width: 4px;
+height: 4px;
+left: calc(50% - 4px/2);
+top: calc(50% - 4px/2);
+
+background: #040405;
+
+
+/* Property 1=spot, status=pressed */
+
+box-sizing: border-box;
+
+position: absolute;
+width: 12px;
+height: 12px;
+left: 392px;
+top: 63px;
+
+background: #040405;
+border: 1px solid #F4D9BB;
+border-radius: 20px;
+
+
+/* Property 1=bar, status=default */
+
+position: absolute;
+width: 130px;
+height: 4px;
+left: 20.02px;
+top: 19.88px;
+
+background: #1D1D1E;
+border-radius: 4px;
+
+
+/* Property 1=bar, status=pressed */
+
+position: absolute;
+width: 130px;
+height: 2px;
+left: 201px;
+top: 19px;
+
+/* Filter selected broderline */
+background: linear-gradient(290.69deg, rgba(230, 188, 139, 0.3) 27.41%, rgba(230, 188, 139, 0.1) 72.59%);
+border-radius: 4px;

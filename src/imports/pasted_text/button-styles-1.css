@@ -1,0 +1,143 @@
+/* size=regular, status=default, type=yellow */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 8px 18px;
+gap: 10px;
+
+position: absolute;
+width: 131px;
+height: 36px;
+left: 26px;
+top: 38px;
+
+background: linear-gradient(270deg, rgba(255, 255, 255, 0) 26.34%, rgba(255, 255, 255, 0.5) 97.85%), #F4D9BB;
+box-shadow: inset 0px 0px 1px #E6BC8B;
+border-radius: 20px;
+
+
+/* Regular Button */
+
+width: 95px;
+height: 20px;
+
+/* Subtitle6, medium 14 */
+font-family: 'TT Turns';
+font-style: normal;
+font-weight: 500;
+font-size: 14px;
+line-height: 21px;
+/* or 150% */
+display: flex;
+align-items: center;
+text-align: center;
+font-feature-settings: 'tnum' on, 'lnum' on;
+
+color: #121213;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* size=small, status=default, type=yellow */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 0px 16px;
+
+position: absolute;
+width: 102px;
+height: 32px;
+left: 232px;
+top: 38px;
+
+background: linear-gradient(270deg, rgba(255, 255, 255, 0) 26.34%, rgba(255, 255, 255, 0.5) 97.85%), #F4D9BB;
+box-shadow: inset 0px 0px 1px #E6BC8B;
+border-radius: 16px;
+
+
+/* Small Button */
+
+width: 70px;
+height: 12px;
+
+/* Btn&Link4, medium 12 */
+font-family: 'TT Turns';
+font-style: normal;
+font-weight: 500;
+font-size: 12px;
+line-height: 12px;
+/* identical to box height, or 100% */
+display: flex;
+align-items: center;
+text-align: center;
+font-feature-settings: 'tnum' on, 'lnum' on;
+
+color: #121213;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* size=tiny, status=default, type=yellow */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 0px 12px;
+
+position: absolute;
+width: 87px;
+height: 24px;
+left: 405px;
+top: 38px;
+
+background: linear-gradient(270deg, rgba(255, 255, 255, 0) 26.34%, rgba(255, 255, 255, 0.5) 97.85%), #F4D9BB;
+box-shadow: inset 0px 0px 1px #E6BC8B;
+border-radius: 16px;
+
+
+/* Tiny Button */
+
+width: 63px;
+height: 12px;
+
+/* Btn&Link4, medium 12 */
+font-family: 'TT Turns';
+font-style: normal;
+font-weight: 500;
+font-size: 12px;
+line-height: 12px;
+/* identical to box height, or 100% */
+display: flex;
+align-items: center;
+text-align: center;
+font-feature-settings: 'tnum' on, 'lnum' on;
+
+color: #121213;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;

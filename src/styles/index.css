@@ -1,0 +1,287 @@
+@import './fonts.css';
+@import './tailwind.css';
+@import './theme.css';
+
+/* ─────────────────────────────────────────
+   Light mode overrides – applied via html.light
+───────────────────────────────────────── */
+html.light {
+  --background: rgba(252, 251, 249, 1);
+  --foreground: rgba(18, 18, 19, 1);
+  --card: rgba(255, 255, 255, 1);
+  --card-foreground: rgba(18, 18, 19, 1);
+  --popover: rgba(255, 255, 255, 0.98);
+  --popover-foreground: rgba(18, 18, 19, 1);
+  --primary: rgba(180, 118, 50, 1);
+  --primary-foreground: rgba(255, 255, 255, 1);
+  --secondary: rgba(241, 240, 238, 1);
+  --secondary-foreground: rgba(18, 18, 19, 1);
+  --muted: rgba(235, 234, 232, 1);
+  --muted-foreground: rgba(102, 102, 103, 1);
+  --accent: rgba(210, 160, 90, 1);
+  --accent-foreground: rgba(255, 255, 255, 1);
+  --destructive: rgba(195, 66, 66, 1);
+  --destructive-foreground: rgba(255, 255, 255, 1);
+  --border: rgba(218, 217, 215, 1);
+  --input: rgba(0, 0, 0, 0);
+  --input-background: rgba(245, 244, 242, 1);
+  --ring: rgba(180, 118, 50, 1);
+  --elevation-sm: 0px 4px 12px 0px rgba(0, 0, 0, 0.08);
+  --chart-1: rgba(180, 118, 50, 1);
+  --chart-2: rgba(15, 133, 86, 1);
+  --chart-3: rgba(195, 66, 66, 1);
+  --chart-4: rgba(122, 122, 123, 1);
+  --chart-5: rgba(210, 160, 90, 1);
+  --sidebar: rgba(246, 245, 243, 1);
+  --sidebar-foreground: rgba(18, 18, 19, 1);
+  --sidebar-primary: rgba(180, 118, 50, 1);
+  --sidebar-primary-foreground: rgba(255, 255, 255, 1);
+  --sidebar-accent: rgba(210, 160, 90, 0.12);
+  --sidebar-accent-foreground: rgba(18, 18, 19, 1);
+  --sidebar-border: rgba(218, 217, 215, 1);
+  --sidebar-ring: rgba(180, 118, 50, 1);
+  /* ── Switch component tokens – Light mode ───────────── */
+  --switch-on:                    #121213;
+  --switch-off:                   #BDBEC0;
+  --switch-content-bg:            #F0F1F3;
+  --switch-content-active-bg:     rgba(191, 124, 0, 0.15);
+  --switch-content-active-icon:   #8D5900;
+  --switch-content-inactive-icon: #666666;
+  --switch-moon-icon:             #2E5BF1;
+  --switch-sun-icon:              #F4D9BB;
+}
+
+/* ── Switch component tokens – Dark mode (default) ──────────── */
+:root {
+  --switch-on:                    #F4D9BB;
+  --switch-off:                   #3B3B3C;
+  --switch-content-bg:            #1D1D1E;
+  --switch-content-active-bg:     rgba(230, 188, 139, 0.15);
+  --switch-content-active-icon:   #F4D9BB;
+  --switch-content-inactive-icon: #7A7A7B;
+  --switch-moon-icon:             #C7CFFF;
+  --switch-sun-icon:              #121213;
+}
+
+/* ───────────────────────────────────────
+   Shared keyframes & utilities
+───────────────────────────────────────── */
+@keyframes ds-spin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+@keyframes ds-shimmer {
+  0% { background-position: -400px 0; }
+  100% { background-position: 400px 0; }
+}
+@keyframes ds-toast-in {
+  from { transform: translateY(12px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+@keyframes ds-ripple {
+  from { transform: scale(0); opacity: 0.4; }
+  to { transform: scale(4); opacity: 0; }
+}
+@keyframes ds-loading-dot {
+  0%, 80%, 100% { opacity: 0.3; transform: scale(0.8); }
+  40% { opacity: 1; transform: scale(1); }
+}
+@keyframes ds-cursor-blink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0; }
+}
+@keyframes ds-bar-wave {
+  0%, 100% { transform: scaleY(0.4); }
+  50% { transform: scaleY(1.8); }
+}
+@keyframes ds-searchbar-expand {
+  0% { width: 0; opacity: 0; }
+  100% { opacity: 1; }
+}
+@keyframes ds-searchbar-text-fade {
+  0%, 30% { opacity: 0; }
+  100% { opacity: 1; }
+}
+
+.ds-spin { animation: ds-spin 0.75s linear infinite; }
+.ds-shimmer {
+  background: linear-gradient(90deg, var(--muted) 25%, var(--border) 50%, var(--muted) 75%);
+  background-size: 800px 100%;
+  animation: ds-shimmer 1.6s infinite;
+}
+.ds-toast-in { animation: ds-toast-in 0.25s ease-out; }
+
+/* Textarea placeholder color — matches SVG spec #585859 = var(--ds-t_placeholder) */
+textarea.ds-scrollbar-module::placeholder {
+  color: var(--ds-t_placeholder);
+  opacity: 1;
+}
+
+.ds-sidebar::-webkit-scrollbar { width: 4px; }
+.ds-sidebar::-webkit-scrollbar-track { background: transparent; }
+.ds-sidebar::-webkit-scrollbar-thumb { background: var(--border); border-radius: 2px; }
+
+/* ─── Custom Scrollbar Styles (1:1 SVG Spec) ────────────────────── */
+
+/* Full Page Scrollbar – 6px wide, rx=3 */
+.ds-scrollbar-full::-webkit-scrollbar { width: 6px; height: 6px; }
+.ds-scrollbar-full::-webkit-scrollbar-track {
+  background-color: transparent !important;
+  border-radius: 3px;
+}
+.ds-scrollbar-full::-webkit-scrollbar-thumb {
+  background-color: var(--ds-lineSubtle) !important;
+  border-radius: 3px;
+}
+.ds-scrollbar-full::-webkit-scrollbar-thumb:hover {
+  background-color: var(--ds-t_third) !important;
+}
+.ds-scrollbar-full::-webkit-scrollbar-thumb:active {
+  background-color: var(--ds-t_third) !important;
+  cursor: grabbing;
+}
+.ds-scrollbar-full::-webkit-scrollbar-corner {
+  background-color: transparent !important;
+}
+/* Firefox */
+.ds-scrollbar-full {
+  scrollbar-width: thin;
+  scrollbar-color: var(--ds-lineSubtle) transparent;
+}
+
+/* Table Scrollbar – 6px wide, rx=3 */
+.ds-scrollbar-table::-webkit-scrollbar { width: 6px; height: 6px; }
+.ds-scrollbar-table::-webkit-scrollbar-track {
+  background-color: transparent !important;
+  border-radius: 3px;
+}
+.ds-scrollbar-table::-webkit-scrollbar-thumb {
+  background-color: var(--ds-lineSubtle) !important;
+  border-radius: 3px;
+}
+.ds-scrollbar-table::-webkit-scrollbar-thumb:hover {
+  background-color: var(--ds-t_third) !important;
+}
+.ds-scrollbar-table::-webkit-scrollbar-thumb:active {
+  background-color: var(--ds-t_third) !important;
+  cursor: grabbing;
+}
+.ds-scrollbar-table::-webkit-scrollbar-corner {
+  background-color: transparent !important;
+}
+/* Firefox */
+.ds-scrollbar-table {
+  scrollbar-width: thin;
+  scrollbar-color: var(--ds-lineSubtle) transparent;
+}
+
+/* Module Scrollbar – 4px wide, rx=2 */
+.ds-scrollbar-module::-webkit-scrollbar { width: 4px; height: 4px; }
+.ds-scrollbar-module::-webkit-scrollbar-track {
+  background-color: transparent !important;
+  border-radius: 2px;
+}
+.ds-scrollbar-module::-webkit-scrollbar-thumb {
+  background-color: var(--ds-lineSubtle) !important;
+  border-radius: 2px;
+  transition: background-color 0.15s ease;
+}
+.ds-scrollbar-module::-webkit-scrollbar-thumb:hover {
+  background-color: var(--ds-t_third) !important;
+}
+.ds-scrollbar-module::-webkit-scrollbar-thumb:active {
+  background-color: var(--ds-t_third) !important;
+  cursor: grabbing;
+}
+.ds-scrollbar-module::-webkit-scrollbar-corner {
+  background-color: transparent !important;
+}
+/* Firefox */
+.ds-scrollbar-module {
+  scrollbar-width: thin;
+  scrollbar-color: var(--ds-lineSubtle) transparent;
+}
+
+/* ─── Hover-reveal Scrollbar Variants ─────────────────────────────── */
+/* Thumb is transparent by default, appears on container :hover */
+
+/* Table hover – 6px, rx=3 */
+.ds-scrollbar-hover-table::-webkit-scrollbar { width: 6px; height: 6px; }
+.ds-scrollbar-hover-table::-webkit-scrollbar-track {
+  background-color: transparent !important;
+  border-radius: 3px;
+}
+.ds-scrollbar-hover-table::-webkit-scrollbar-thumb {
+  background-color: transparent !important;
+  border-radius: 3px;
+  transition: background-color 0.2s ease;
+}
+.ds-scrollbar-hover-table:hover::-webkit-scrollbar-thumb {
+  background-color: var(--ds-lineSubtle) !important;
+}
+.ds-scrollbar-hover-table:hover::-webkit-scrollbar-thumb:hover {
+  background-color: var(--ds-t_third) !important;
+}
+.ds-scrollbar-hover-table:hover::-webkit-scrollbar-thumb:active {
+  background-color: var(--ds-t_third) !important;
+  cursor: grabbing;
+}
+.ds-scrollbar-hover-table::-webkit-scrollbar-corner {
+  background-color: transparent !important;
+}
+/* Firefox */
+.ds-scrollbar-hover-table {
+  scrollbar-width: thin;
+  scrollbar-color: transparent transparent;
+}
+.ds-scrollbar-hover-table:hover {
+  scrollbar-color: var(--ds-lineSubtle) transparent;
+}
+
+/* Module hover – 4px, rx=2 */
+.ds-scrollbar-hover-module::-webkit-scrollbar { width: 4px; height: 4px; }
+.ds-scrollbar-hover-module::-webkit-scrollbar-track {
+  background-color: transparent !important;
+  border-radius: 2px;
+}
+.ds-scrollbar-hover-module::-webkit-scrollbar-thumb {
+  background-color: transparent !important;
+  border-radius: 2px;
+  transition: background-color 0.2s ease;
+}
+.ds-scrollbar-hover-module:hover::-webkit-scrollbar-thumb {
+  background-color: var(--ds-lineSubtle) !important;
+}
+.ds-scrollbar-hover-module:hover::-webkit-scrollbar-thumb:hover {
+  background-color: var(--ds-t_third) !important;
+}
+.ds-scrollbar-hover-module:hover::-webkit-scrollbar-thumb:active {
+  background-color: var(--ds-t_third) !important;
+  cursor: grabbing;
+}
+.ds-scrollbar-hover-module::-webkit-scrollbar-corner {
+  background-color: transparent !important;
+}
+/* Firefox */
+.ds-scrollbar-hover-module {
+  scrollbar-width: thin;
+  scrollbar-color: transparent transparent;
+}
+.ds-scrollbar-hover-module:hover {
+  scrollbar-color: var(--ds-lineSubtle) transparent;
+}
+
+/* Hide scrollbar utility */
+.hide-scrollbar::-webkit-scrollbar { display: none; }
+.hide-scrollbar { scrollbar-width: none; }
+
+/* ─── DS Select dropdown animations ──────────────────────────────── */
+@keyframes dsSelectDropIn {
+  from { opacity: 0; transform: scaleY(0.8) translateY(-4px); }
+  to { opacity: 1; transform: scaleY(1) translateY(0); }
+}
+@keyframes dsSelectFadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+@keyframes dsSelectSlideUp {
+  from { transform: translateY(100%); }
+  to { transform: translateY(0); }
+}

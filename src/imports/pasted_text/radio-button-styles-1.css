@@ -1,0 +1,134 @@
+/* type=RadioSelectBoxLarge, status=Default */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 7px 12px;
+gap: 10px;
+
+position: absolute;
+width: 117px;
+height: 36px;
+left: 31px;
+top: 19px;
+
+background: #29292A;
+border-radius: 8px;
+
+
+/* Button-Text */
+
+width: 93px;
+height: 21px;
+
+/* Body2, regular 14 */
+font-family: 'TT Turns';
+font-style: normal;
+font-weight: 400;
+font-size: 14px;
+line-height: 21px;
+/* identical to box height, or 150% */
+display: flex;
+align-items: center;
+text-align: center;
+font-feature-settings: 'tnum' on, 'lnum' on;
+
+color: #CACACB;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* type=RadioSelectBoxMiddle, status=Default */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 3px 12px;
+
+position: absolute;
+width: 56px;
+height: 24px;
+left: 141px;
+top: 545px;
+
+background: #29292A;
+border-radius: 6px;
+
+
+/* Button-Text */
+
+width: 32px;
+height: 18px;
+
+/* Caption1, regular 12 */
+font-family: 'TT Turns';
+font-style: normal;
+font-weight: 400;
+font-size: 12px;
+line-height: 18px;
+/* identical to box height, or 150% */
+display: flex;
+align-items: center;
+text-align: center;
+font-feature-settings: 'tnum' on, 'lnum' on;
+
+color: #CACACB;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* type=RadioSelectBoxSmall, status=Default */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+padding: 6px 8px;
+
+position: absolute;
+width: 48px;
+height: 22px;
+left: 140px;
+top: 794px;
+
+border-radius: 20px;
+
+
+/* 100% */
+
+width: 32px;
+height: 22px;
+
+/* Caption1, regular 12 */
+font-family: 'TT Turns';
+font-style: normal;
+font-weight: 400;
+font-size: 12px;
+line-height: 18px;
+/* or 150% */
+display: flex;
+align-items: center;
+text-align: center;
+font-feature-settings: 'tnum' on, 'lnum' on;
+
+color: #7A7A7B;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;

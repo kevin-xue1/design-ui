@@ -1,0 +1,338 @@
+/* Size=D/L mode, status=Dark */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: flex-end;
+align-items: flex-start;
+padding: 0px;
+gap: 10px;
+isolation: isolate;
+
+position: absolute;
+width: 34px;
+height: 20px;
+left: 406px;
+top: 101px;
+
+
+
+/* Rectangle 6389 */
+
+box-sizing: border-box;
+
+width: 34px;
+height: 20px;
+
+border: 1px solid #3B3B3C;
+border-radius: 14px;
+transform: matrix(-1, 0, 0, 1, 0, 0);
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+z-index: 0;
+
+
+/* Group 2085663090 */
+
+position: absolute;
+width: 14px;
+height: 14px;
+left: 2.68px;
+top: 3px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+z-index: 1;
+
+
+/* Ellipse 6327 */
+
+position: absolute;
+width: 14px;
+height: 14px;
+left: 2.68px;
+top: 3px;
+
+background: #3B3B3C;
+
+
+/* icons/l-moon */
+
+position: absolute;
+width: 14px;
+height: 14px;
+left: 2.68px;
+top: 3px;
+
+
+
+/* Vector 4276 */
+
+position: absolute;
+height: 10px;
+left: 2px;
+right: 2px;
+top: calc(50% - 10px/2);
+
+background: #C7CFFF;
+
+
+/* Size=D/L mode, status=Light */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: flex-end;
+align-items: flex-start;
+padding: 0px;
+gap: 10px;
+isolation: isolate;
+
+position: absolute;
+width: 34px;
+height: 20px;
+left: 406px;
+top: 27px;
+
+
+
+/* Rectangle 6389 */
+
+box-sizing: border-box;
+
+width: 34px;
+height: 20px;
+
+border: 1px solid #F4D9BB;
+border-radius: 14px;
+transform: matrix(-1, 0, 0, 1, 0, 0);
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+z-index: 0;
+
+
+/* Group 2085663092 */
+
+position: absolute;
+width: 14px;
+height: 14px;
+left: 16.68px;
+top: 3px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+z-index: 1;
+
+
+/* Ellipse 6328 */
+
+position: absolute;
+width: 14px;
+height: 14px;
+left: 16.68px;
+top: 3px;
+
+background: #F4D9BB;
+
+
+/* icons/l-sun */
+
+position: absolute;
+width: 14px;
+height: 14px;
+left: 16.68px;
+top: 3px;
+
+
+
+/* Vector */
+
+position: absolute;
+left: 8.33%;
+right: 8.33%;
+top: 8.33%;
+bottom: 8.33%;
+
+background: #121213;
+
+
+/* Size=D/L mode, status=Dark */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: flex-end;
+align-items: flex-start;
+padding: 0px;
+gap: 10px;
+isolation: isolate;
+
+position: absolute;
+width: 34px;
+height: 20px;
+left: 405.68px;
+top: 101px;
+
+
+
+/* Rectangle 6389 */
+
+box-sizing: border-box;
+
+width: 34px;
+height: 20px;
+
+border: 1px solid #BDBEC0;
+border-radius: 14px;
+transform: matrix(-1, 0, 0, 1, 0, 0);
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+z-index: 0;
+
+
+/* Group 2085663090 */
+
+position: absolute;
+width: 14px;
+height: 14px;
+left: 3px;
+top: 3px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+z-index: 1;
+
+
+/* Ellipse 6327 */
+
+position: absolute;
+width: 14px;
+height: 14px;
+left: 3px;
+top: 3px;
+
+background: #BDBEC0;
+
+
+/* icons/l-moon */
+
+position: absolute;
+width: 14px;
+height: 14px;
+left: 3px;
+top: 3px;
+
+
+
+/* Vector 4276 */
+
+position: absolute;
+height: 10px;
+left: 2px;
+right: 2px;
+top: calc(50% - 10px/2);
+
+background: #2E5BF1;
+
+
+/* Size=D/L mode, status=Light */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: flex-end;
+align-items: flex-start;
+padding: 0px;
+gap: 10px;
+isolation: isolate;
+
+position: absolute;
+width: 34px;
+height: 20px;
+left: 406px;
+top: 27px;
+
+
+
+/* Rectangle 6389 */
+
+box-sizing: border-box;
+
+width: 34px;
+height: 20px;
+
+border: 1px solid #121213;
+border-radius: 14px;
+transform: matrix(-1, 0, 0, 1, 0, 0);
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+z-index: 0;
+
+
+/* Group 2085663092 */
+
+position: absolute;
+width: 14px;
+height: 14px;
+left: 17px;
+top: 3px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+z-index: 1;
+
+
+/* Ellipse 6328 */
+
+position: absolute;
+width: 14px;
+height: 14px;
+left: 17px;
+top: 3px;
+
+background: #121213;
+
+
+/* icons/l-sun */
+
+position: absolute;
+width: 14px;
+height: 14px;
+left: 17px;
+top: 3px;
+
+
+
+/* Vector */
+
+position: absolute;
+left: 8.33%;
+right: 8.33%;
+top: 8.33%;
+bottom: 8.33%;
+
+background: #F4D9BB;

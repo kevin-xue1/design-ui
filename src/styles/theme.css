@@ -1,0 +1,621 @@
+/* TT Turns is a commercial font — add your @font-face rules to /src/styles/fonts.css once you have the font files */
+/* DM Sans is used as the fallback (already imported in fonts.css) */
+
+@custom-variant dark (&:is(.dark *));
+
+:root {
+  --font-size: 16px;
+  /* Typography variables */
+  --text-display1: 80px;
+  --text-display2: 72px;
+  --text-title1: 64px;
+  --text-title2: 52px;
+  --text-title3: 48px;
+  --text-title4: 40px;
+  --text-title5: 36px;
+  --text-headline1: 32px;
+  --text-headline2: 28px;
+  --text-headline3: 24px;
+  --text-headline4: 20px;
+  --text-headline5: 18px;
+  --text-headline6: 18px;
+  --text-subtitle1: 24px;
+  --text-subtitle2: 20px;
+  --text-subtitle3: 20px;
+  --text-subtitle4: 18px;
+  --text-subtitle5: 16px;
+  --text-subtitle6: 14px;
+  --text-subtitle7: 12px;
+  --text-body1: 16px;
+  --text-body2: 14px;
+  --text-btry-link1: 20px;
+  --text-btry-link2: 16px;
+  --text-btry-link3: 14px;
+  --text-btry-link4: 12px;
+  --text-caption1: 12px;
+  --text-caption2: 11px;
+  --text-caption3: 10px;
+  
+  /* Line heights for Display and Title */
+  --line-height-display1: 85px;
+  --line-height-display2: 78px;
+  --line-height-title1: 70px;
+  --line-height-title2: 60px;
+  --line-height-title3: 56px;
+  --line-height-title4: 48px;
+  --line-height-title5: 45px;
+  
+  /* Line heights for Headline */
+  --line-height-headline1: 40px;
+  --line-height-headline2: 36px;
+  --line-height-headline3: 32px;
+  --line-height-headline4: 28px;
+  --line-height-headline5: 26px;
+  --line-height-headline6: 26px;
+  
+  /* Line heights for Subtitle and Body */
+  --line-height-subtitle1: 32px;
+  --line-height-subtitle2: 28px;
+  --line-height-subtitle3: 28px;
+  --line-height-subtitle4: 26px;
+  --line-height-subtitle5: 24px;
+  --line-height-subtitle6: 21px;
+  --line-height-subtitle7: 18px;
+  --line-height-body1: 24px;
+  --line-height-body2: 21px;
+  
+  /* Line heights for Btn/Link */
+  --line-height-btry-link1: 20px;
+  --line-height-btry-link2: 16px;
+  --line-height-btry-link3: 14px;
+  --line-height-btry-link4: 12px;
+  
+  /* Line heights for Caption */
+  --line-height-caption1: 18px;
+  --line-height-caption2: 17px;
+  --line-height-caption3: 16px;
+  
+  /* Legacy variables for backward compatibility */
+  --text-buttons: 16px;
+  --text-label-rc: 16px;
+  --text-label-l: 14px;
+  --text-read-l: 16px;
+  --text-read-s: 14px;
+  --text-struck-link1: 20px;
+  --text-run-text-l: 16px;
+  --text-run-text-s: 14px;
+  --text-run-txt: 12px;
+  --text-captions: 12px;
+  --text-label-s: 11px;
+  --text-h1: 64px;
+  --text-h2: 36px;
+  --text-h3: 20px;
+  --text-h4: 18px;
+  --text-base: 16px;
+  --text-label: 14px;
+  --text-button: 14px;
+  --text-button-large: 20px;
+  --text-navigation: 14px;
+  --text-table-header: 12px;
+  
+  /* Font weights */
+  --font-weight-light: 300;
+  --font-weight-normal: 400;
+  --font-weight-medium: 500;
+  --font-weight-demibold: 600;
+  --font-weight-bold: 700;
+  
+  /* Font family */
+  --font-family: 'TT Turns', 'DM Sans', sans-serif;
+  
+  /* ─────────────────────────────────────────
+     Dark Mode Color Palette (默认颜色库)
+  ───────────────────────────────────────── */
+  
+  /* Primary 主色系 */
+  --ds-primary: #F4D9BB;
+  --ds-primaryHover: #FFEDCE;
+  --ds-primaryAccent-01: #E6BC8B;
+  --ds-highlight: #F4D9BB;
+  --ds-brand: #F4D9BB;
+  --ds-secondary: #C7CFFF;
+  --ds-button: linear-gradient(to top left, #FFEDCE 0%, #F0CBA4 100%);
+  --ds-button-hover: linear-gradient(to top left, #FFFFFF 0%, #FFEDCE 100%);
+  
+  /* Buy/Sell 交易色系 */
+  --ds-buy: #0F8556;
+  --ds-buyHover: #339C6B;
+  --ds-sell: #C34242;
+  --ds-sellHover: #D85553;
+  
+  /* Text/Icons 文字与图标 */
+  --ds-t_primay: #FFFFFF;
+  --ds-t_secondary: #CACACB;
+  --ds-t_third: #7A7A7B;
+  --ds-t_disabled: #666667;
+  --ds-t_placeholder: #585859;
+  --ds-t_white: #FFFFFF;
+  --ds-t_black: #121213;
+  --ds-t_inverse: #121213;
+  --ds-t_buy: #1FCB87;
+  --ds-t_sell: #F56C6A;
+  --ds-t_error: #FF5370;
+  --ds-t_success: #14B77D;
+  --ds-t_warning: #FFE57F;
+  --ds-t_link: #E6BC8B;
+  --ds-t_linkHover: #F4D9BB;
+  
+  /* Line 线条 */
+  --ds-line: #2E2E2F;
+  --ds-lineSubtle: #1D1D1E;
+  --ds-lineStrong: #3B3B3C;
+  --ds-button-line: linear-gradient(110.565deg, rgb(255, 255, 255) 9.9461%, rgba(255, 255, 255, 0) 42.41%, rgba(255, 255, 255, 0.7) 85.066%);
+  --ds-filter-selected-broderline: linear-gradient(-49.2047deg, rgba(230, 188, 139, 0.3) 27.409%, rgba(230, 188, 139, 0.1) 72.591%);
+  --ds-dialog-line: linear-gradient(172.592deg, rgba(41, 41, 42, 0.5) 0%, rgb(4, 4, 5) 53.971%, rgb(29, 29, 30) 100%);
+  
+  /* Background 背景 */
+  --ds-bg1: #040405;
+  --ds-interactive-bg: #121213;
+  --ds-interactive-bg-hover: #1D1D1E;
+  --ds-interactive-01: #1D1D1E;
+  --ds-interactive-01-hover: #272728;
+  --ds-interactive-02: #29292A;
+  --ds-interactive-02-hover: #333334;
+  --ds-interactive-03: #383839;
+  --ds-interactive-03-hover: #424243;
+  --ds-dialog: linear-gradient(143.179deg, rgb(18, 18, 19) 31.558%, rgb(0, 0, 0) 100%);
+  --ds-interactive-disabled: #2C2C2D;
+  --ds-tab-selected-bg: linear-gradient(235.08deg, #29292A -76.54%, #121213 104.89%);
+  --ds-tab-selected-shadow: 5px 0px 12px 0px rgba(0, 0, 0, 0.4), inset 0px 0px 2px rgba(255, 255, 255, 0.05);
+  
+  /* Secondary Yellow Button 渐变边框 & 背景 (from SVG 1:1 extraction) */
+  --ds-sec-yellow-bg: rgba(230,188,139,0.15);
+  --ds-sec-yellow-bg-hover: rgba(230,188,139,0.25);
+  --ds-sec-yellow-bg-overlay: linear-gradient(to left, rgba(0,0,0,0) 26.35%, rgba(0,0,0,0.5) 97.85%);
+  --ds-sec-yellow-border: linear-gradient(335deg, rgba(244,217,187,0.15) 0%, rgba(46,46,46,0.23) 29.25%, rgba(50,50,50,0.1) 53.18%, rgba(244,217,187,0.7) 100%);
+  --ds-sec-yellow-inner-shadow: inset 0 0 1px 0 rgba(230,188,139,1);
+  --ds-sec-yellow-text: #F4D9BB;
+  --ds-sec-yellow-loading-bar: #F4D9BB;
+
+  /* Primary Button (from SVG logo-17) */
+  --ds-primary-btn-bg: linear-gradient(to right, #E4B48C 0%, #FFF2DC 100%);
+  --ds-primary-btn-bg-hover: linear-gradient(to right, #F0CBA4 0%, #FFFFFF 100%);
+  --ds-primary-btn-border: linear-gradient(to bottom right, rgba(255,255,255,1) 0%, rgba(255,255,255,0) 43.2%, rgba(255,255,255,0.7) 100%);
+  --ds-primary-btn-text: #121213;
+
+  /* Secondary Grey Button (from SVG logo-14/15 1:1 extraction) */
+  --ds-sec-grey-bg: #29292A;
+  --ds-sec-grey-bg-overlay: linear-gradient(to left, rgba(0,0,0,0) 0%, rgba(0,0,0,1) 100%);
+  --ds-sec-grey-bg-overlay-opacity: 0.5;
+  --ds-sec-grey-bg-hover: #333334;
+  --ds-sec-grey-bg-hover-overlay-opacity: 0.3;
+  --ds-sec-grey-border: linear-gradient(315deg, rgba(200,200,200,0.6) 0%, rgba(50,50,50,0) 35%, rgba(50,50,50,0) 65%, rgba(200,200,200,1) 100%);
+  --ds-sec-grey-border-opacity: 1;
+  --ds-sec-grey-inner-shadow: inset 0 0 1px 0 rgba(41,41,42,1);
+  --ds-sec-grey-text: #CACACB;
+  --ds-sec-grey-text-hover: #FFFFFF;
+  --ds-sec-grey-disabled-bg: rgba(56,56,57,0.5);
+  --ds-sec-grey-disabled-bg-overlay-opacity: 0;
+  --ds-sec-grey-disabled-text: #666667;
+  --ds-sec-grey-disabled-border: linear-gradient(180deg, rgba(41,41,42,0.5) 0%, rgba(4,4,5,1) 54%, rgba(29,29,30,1) 100%);
+  --ds-sec-grey-disabled-border-opacity: 1;
+  --ds-sec-grey-disabled-opacity: 1;
+  --ds-sec-grey-loading-bar: #CACACB;
+
+  /* Square Icon Button (10. 方形按钮 from SVG) */
+  --ds-square-primary-bg: linear-gradient(to bottom left, #FFEDCE 0%, #F0CBA4 100%);
+  --ds-square-primary-bg-hover: linear-gradient(to bottom left, #FFF5E0 0%, #F4D9BB 100%);
+  --ds-square-primary-border: linear-gradient(135deg, rgba(255,255,255,1) 0%, rgba(255,255,255,0) 43.2%, rgba(255,255,255,0.7) 100%);
+  --ds-square-primary-icon: #121213;
+  --ds-square-dark-bg: #29292A;
+  --ds-square-dark-bg-hover: #333334;
+  --ds-square-dark-icon: #FFFFFF;
+
+  /* ─────────────────────────────────────────
+     Existing Design System Tokens
+  ───────────────────────────────────────── */
+  
+  /* The default background color for the application. */
+  --background: rgba(4, 4, 5, 1.00);
+  /* The default color for elements or text that appears on top of the background. */
+  --foreground: rgba(255, 255, 255, 1.00);
+  /* The background color for cards, modals, and other containers. */
+  --card: rgba(4, 4, 5, 0.70);
+  /* The default color for text or elements that appear on top of cards, modals and other background containers. */
+  --card-foreground: rgba(255, 255, 255, 1.00);
+  /* The background color for dropdowns and tooltips. */
+  --popover: rgba(56, 56, 57, 0.50);
+  /* The default color for text or elements that appear on top of dropdowns and tooltips. */
+  --popover-foreground: rgba(255, 255, 255, 1.00);
+  /* The primary color used for buttons, links, and other interactive elements. */
+  --primary: rgba(244, 217, 187, 1.00);
+  /* The default color for text or elements that appear on top of primary colored elements. */
+  --primary-foreground: rgba(18, 18, 19, 1.00);
+  /* The secondary color used for secondary(but NOT-DESTRUCTIVE) buttons and interactive elements. */
+  --secondary: rgba(41, 41, 42, 1.00);
+  /* The default color for text or elements that appear on top of secondary colored elements. */
+  --secondary-foreground: rgba(255, 255, 255, 1.00);
+  /* The muted color used for less prominent elements, such as disabled buttons or disabled text. */
+  --muted: rgba(44, 44, 45, 1.00);
+  /* The default color for text or elements that appear on top of muted colored elements. */
+  --muted-foreground: rgba(102, 102, 103, 1.00);
+  /* The accent color used for highlights, links, and other interactive elements. */
+  --accent: rgba(230, 188, 139, 1.00);
+  /* The default color for text or elements that appear on top of accent colored elements. */
+  --accent-foreground: rgba(18, 18, 19, 1.00);
+  /* The color used for background in destructive actions, such as delete buttons or error messages. */
+  --destructive: rgba(195, 66, 66, 1.00);
+  /* The default color for text or elements that appear on top of destructive colored elements. */
+  --destructive-foreground: rgba(255, 255, 255, 1.00);
+  /* The default border color for elements such as inputs, buttons, and other containers. */
+  --border: rgba(46, 46, 47, 1.00);
+  /* The default background color for input fields once the text has been filled. Should be either transparent or match the input-background. */
+  --input: rgba(0, 0, 0, 0);
+  /* The default background color for input fields, text areas, and other input elements. */
+  --input-background: rgba(29, 29, 30, 1.00);
+  /* The color for focus rings, outlines, and other focus indicators. */
+  --ring: rgba(244, 217, 187, 1.00);
+  /* Shadow for small elevations, such as cards or modals. */
+  --elevation-sm: 0px 4px 12px 0px rgba(0, 0, 0, 0.12);
+  /* The color for chart elements, such as a bar or line in a chart. */
+  --chart-1: rgba(244, 217, 187, 1.00);
+  /* The color for another chart element, such as a bar or line in a chart. */
+  --chart-2: rgba(15, 133, 86, 1.00);
+  /* The color for another chart element, such as a bar or line in a chart. */
+  --chart-3: rgba(195, 66, 66, 1.00);
+  /* The color for another chart element, such as a bar or line in a chart. */
+  --chart-4: rgba(122, 122, 123, 1.00);
+  /* The color for another chart element, such as a bar or line in a chart. */
+  --chart-5: rgba(230, 188, 139, 1.00);
+  /* The default border radius for elements such as buttons, cards, and other containers. */
+  --radius: 20px;
+  /* Border radius for button elements. */
+  --radius-button: 20px;
+  /* Border radius for card elements. */
+  --radius-card: 16px;
+  /* The background color for sidebars, navigation menus, and other persistent elements. */
+  --sidebar: rgba(4, 4, 5, 1.00);
+  /* The default color for text or elements that appear on top of sidebars, navigation menus, and other persistent elements. */
+  --sidebar-foreground: rgba(255, 255, 255, 1.00);
+  /* The primary color used for buttons, links, and other interactive elements in sidebars and navigation menus. */
+  --sidebar-primary: rgba(244, 217, 187, 1.00);
+  /* The default color for text or elements that appear on top of primary colored elements in sidebars and navigation menus. */
+  --sidebar-primary-foreground: rgba(18, 18, 19, 1.00);
+  /* The accent color used for highlights, links, and other interactive elements in sidebars and navigation menus. */
+  --sidebar-accent: rgba(230, 188, 139, 1.00);
+  /* The default color for text or elements that appear on top of accent colored elements in sidebars and navigation menus. */
+  --sidebar-accent-foreground: rgba(18, 18, 19, 1.00);
+  /* The default border color for elements in sidebars and navigation menus. */
+  --sidebar-border: rgba(46, 46, 47, 1.00);
+  /* The default color for focus rings, outlines, and other focus indicators in sidebars and navigation menus. */
+  --sidebar-ring: rgba(244, 217, 187, 1.00);
+}
+
+/* ─────────────────────────────────────────
+   Light Mode Color Palette (从 Figma 设计稿 1:1 还原)
+──────────────────────────────────────── */
+html.light {
+  /* Primary 主色系 */
+  --ds-primary: #121213;
+  --ds-primaryHover: #3B3B3C;
+  --ds-primaryAccent-01: #E6BC8B;
+  --ds-highlight: #8D5900;
+  --ds-brand: #F4D9BB;
+  --ds-secondary: #2E5BF1;
+  --ds-button: linear-gradient(to top left, #121213 0%, #3B3B3C 100%);
+  --ds-button-hover: linear-gradient(to top left, #3B3B3C 0%, #666666 100%);
+  
+  /* Buy/Sell 交易色系 */
+  --ds-buy: #139E5F;
+  --ds-buyHover: #39AF75;
+  --ds-sell: #DA514F;
+  --ds-sellHover: #EA6360;
+  
+  /* Text/Icons 文字与图标 */
+  --ds-t_primay: #121213;
+  --ds-t_secondary: #333333;
+  --ds-t_third: #666666;
+  --ds-t_disabled: #89898A;
+  --ds-t_placeholder: #9E9E9F;
+  --ds-t_white: #FFFFFF;
+  --ds-t_black: #121213;
+  --ds-t_inverse: #FFFFFF;
+  --ds-t_buy: #139E5F;
+  --ds-t_sell: #DA514F;
+  --ds-t_error: #EE4363;
+  --ds-t_success: #00AA71;
+  --ds-t_warning: #BF7C00;
+  --ds-t_link: #122CC4;
+  --ds-t_linkHover: #2E5BF1;
+  
+  /* Line 线条 */
+  --ds-line: #DEDFE1;
+  --ds-lineSubtle: #EDEEF0;
+  --ds-lineStrong: #BDBEC0;
+  --ds-button-line: linear-gradient(110.565deg, rgb(255, 255, 255) 9.9461%, rgba(255, 255, 255, 0) 42.41%, rgba(255, 255, 255, 0.7) 85.066%);
+  --ds-filter-selected-broderline: linear-gradient(-49.2047deg, rgba(230, 188, 139, 0.3) 27.409%, rgba(230, 188, 139, 0.1) 72.591%);
+  --ds-dialog-line: linear-gradient(162.877deg, rgba(232, 232, 233, 0.5) 0%, rgb(255, 255, 255) 50.117%, rgb(222, 222, 223) 100%);
+  
+  /* Background 背景 */
+  --ds-bg1: #F4F4F8;
+  --ds-interactive-bg: #FEFEFF;
+  --ds-interactive-bg-hover: #F7F8FA;
+  --ds-interactive-01: #F0F1F3;
+  --ds-interactive-01-hover: #E9EAEC;
+  --ds-interactive-02: #E8E8E9;
+  --ds-interactive-02-hover: #E1E1E2;
+  --ds-interactive-03: #DEDEDF;
+  --ds-interactive-03-hover: #D7D7D8;
+  --ds-dialog: linear-gradient(162.877deg, rgb(254, 254, 255) 0%, rgb(244, 244, 248) 100%);
+  --ds-interactive-disabled: #D7D7D8;
+  --ds-tab-selected-bg: linear-gradient(235.08deg, color-mix(in srgb, var(--ds-bg1) 50%, transparent) -76.54%, var(--ds-t_white) 104.89%);
+  --ds-tab-selected-shadow: 5px 0px 12px 0px rgba(0, 0, 0, 0.1);
+
+  /* Secondary Yellow Button – Light mode overrides */
+  --ds-sec-yellow-bg: #F4D9BB;
+  --ds-sec-yellow-bg-overlay: linear-gradient(to left, rgba(255,255,255,0) 26.35%, rgba(255,255,255,0.5) 97.85%);
+  --ds-sec-yellow-bg-hover: #FFEDCE;
+  --ds-sec-yellow-border: linear-gradient(335deg, rgba(255,255,255,0.15) 0%, rgba(244,217,187,0.23) 29.25%, rgba(244,217,187,0.1) 53.18%, rgba(255,255,255,0.7) 100%);
+  --ds-sec-yellow-inner-shadow: inset 0 0 1px 0 rgba(230,188,139,1);
+  --ds-sec-yellow-text: #121213;
+  --ds-sec-yellow-loading-bar: #121213;
+
+  /* Primary Button – Light mode overrides (from SVG icon-10: solid black, no gradient) */
+  --ds-primary-btn-bg: #121213;
+  --ds-primary-btn-bg-hover: #3B3B3C;
+  --ds-primary-btn-border: transparent;
+  --ds-primary-btn-text: #FFFFFF;
+
+  /* Secondary Grey Button – Light mode overrides */
+  --ds-sec-grey-bg: #E8E8E9;
+  --ds-sec-grey-bg-overlay: linear-gradient(to left, rgba(255,255,255,0) 0%, rgba(255,255,255,1) 100%);
+  --ds-sec-grey-bg-overlay-opacity: 0.7;
+  --ds-sec-grey-bg-hover: #E8E8E9;
+  --ds-sec-grey-bg-hover-overlay-opacity: 0.9;
+  --ds-sec-grey-border: linear-gradient(160deg, rgba(232,232,233,1) 0%, rgba(255,255,255,1) 50%, rgba(200,200,200,1) 100%);
+  --ds-sec-grey-border-opacity: 1;
+  --ds-sec-grey-inner-shadow: inset 0 0 1px 0 rgba(41,41,42,1);
+  --ds-sec-grey-text: #333333;
+  --ds-sec-grey-text-hover: #121213;
+  --ds-sec-grey-disabled-bg: #E8E8E9;
+  --ds-sec-grey-disabled-bg-overlay-opacity: 0.5;
+  --ds-sec-grey-disabled-text: #333333;
+  --ds-sec-grey-disabled-border: linear-gradient(160deg, rgba(232,232,233,0.5) 0%, rgba(255,255,255,1) 50.1%, rgba(222,222,223,1) 100%);
+  --ds-sec-grey-disabled-border-opacity: 1;
+  --ds-sec-grey-disabled-opacity: 0.7;
+  --ds-sec-grey-loading-bar: #333333;
+
+  /* Square Icon Button – Light mode overrides */
+  --ds-square-primary-bg: #121213;
+  --ds-square-primary-bg-hover: #3B3B3C;
+  --ds-square-primary-border: transparent;
+  --ds-square-primary-icon: #FFFFFF;
+  --ds-square-dark-bg: #E8E8E9;
+  --ds-square-dark-bg-hover: #DEDEDF;
+  --ds-square-dark-icon: #121213;
+}
+
+.dark {
+  --background: rgba(4, 4, 5, 1.00);
+  --foreground: rgba(255, 255, 255, 1.00);
+  --card: rgba(4, 4, 5, 0.70);
+  --card-foreground: rgba(255, 255, 255, 1.00);
+  --popover: rgba(56, 56, 57, 0.50);
+  --popover-foreground: rgba(255, 255, 255, 1.00);
+  --primary: rgba(244, 217, 187, 1.00);
+  --primary-foreground: rgba(18, 18, 19, 1.00);
+  --secondary: rgba(41, 41, 42, 1.00);
+  --secondary-foreground: rgba(255, 255, 255, 1.00);
+  --muted: rgba(44, 44, 45, 1.00);
+  --muted-foreground: rgba(102, 102, 103, 1.00);
+  --accent: rgba(230, 188, 139, 1.00);
+  --accent-foreground: rgba(18, 18, 19, 1.00);
+  --destructive: rgba(195, 66, 66, 1.00);
+  --destructive-foreground: rgba(255, 255, 255, 1.00);
+  --border: rgba(46, 46, 47, 1.00);
+  --input: rgba(0, 0, 0, 0);
+  --input-background: rgba(29, 29, 30, 1.00);
+  --ring: rgba(244, 217, 187, 1.00);
+  --chart-1: rgba(244, 217, 187, 1.00);
+  --chart-2: rgba(15, 133, 86, 1.00);
+  --chart-3: rgba(195, 66, 66, 1.00);
+  --chart-4: rgba(122, 122, 123, 1.00);
+  --chart-5: rgba(230, 188, 139, 1.00);
+  --sidebar: rgba(4, 4, 5, 1.00);
+  --sidebar-foreground: rgba(255, 255, 255, 1.00);
+  --sidebar-primary: rgba(244, 217, 187, 1.00);
+  --sidebar-primary-foreground: rgba(18, 18, 19, 1.00);
+  --sidebar-accent: rgba(230, 188, 139, 1.00);
+  --sidebar-accent-foreground: rgba(18, 18, 19, 1.00);
+  --sidebar-border: rgba(46, 46, 47, 1.00);
+  --sidebar-ring: rgba(244, 217, 187, 1.00);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-input-background: var(--input-background);
+  --color-ring: var(--ring);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --radius-sm: calc(var(--radius-card) - 4px);
+  --radius-md: calc(var(--radius-card) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+  
+  /* Dark Mode Color Palette - Tailwind utilities */
+  /* Primary 主色系 */
+  --color-ds-primary: var(--ds-primary);
+  --color-ds-primaryHover: var(--ds-primaryHover);
+  --color-ds-primaryAccent-01: var(--ds-primaryAccent-01);
+  --color-ds-highlight: var(--ds-highlight);
+  --color-ds-brand: var(--ds-brand);
+  --color-ds-secondary: var(--ds-secondary);
+  
+  /* Buy/Sell 交易色系 */
+  --color-ds-buy: var(--ds-buy);
+  --color-ds-buyHover: var(--ds-buyHover);
+  --color-ds-sell: var(--ds-sell);
+  --color-ds-sellHover: var(--ds-sellHover);
+  
+  /* Text/Icons 文字与图标 */
+  --color-ds-t_primay: var(--ds-t_primay);
+  --color-ds-t_secondary: var(--ds-t_secondary);
+  --color-ds-t_third: var(--ds-t_third);
+  --color-ds-t_disabled: var(--ds-t_disabled);
+  --color-ds-t_placeholder: var(--ds-t_placeholder);
+  --color-ds-t_white: var(--ds-t_white);
+  --color-ds-t_black: var(--ds-t_black);
+  --color-ds-t_inverse: var(--ds-t_inverse);
+  --color-ds-t_buy: var(--ds-t_buy);
+  --color-ds-t_sell: var(--ds-t_sell);
+  --color-ds-t_error: var(--ds-t_error);
+  --color-ds-t_success: var(--ds-t_success);
+  --color-ds-t_warning: var(--ds-t_warning);
+  --color-ds-t_link: var(--ds-t_link);
+  --color-ds-t_linkHover: var(--ds-t_linkHover);
+  
+  /* Line 线条 */
+  --color-ds-line: var(--ds-line);
+  --color-ds-lineSubtle: var(--ds-lineSubtle);
+  --color-ds-lineStrong: var(--ds-lineStrong);
+  
+  /* Background 背景 */
+  --color-ds-bg1: var(--ds-bg1);
+  --color-ds-interactive-bg: var(--ds-interactive-bg);
+  --color-ds-interactive-bg-hover: var(--ds-interactive-bg-hover);
+  --color-ds-interactive-01: var(--ds-interactive-01);
+  --color-ds-interactive-01-hover: var(--ds-interactive-01-hover);
+  --color-ds-interactive-02: var(--ds-interactive-02);
+  --color-ds-interactive-02-hover: var(--ds-interactive-02-hover);
+  --color-ds-interactive-03: var(--ds-interactive-03);
+  --color-ds-interactive-03-hover: var(--ds-interactive-03-hover);
+  --color-ds-interactive-disabled: var(--ds-interactive-disabled);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: var(--font-family);
+  }
+}
+
+/**
+ * Base typography. This is not applied to elements which have an ancestor with a Tailwind text class.
+ */
+@layer base {
+  :where(:not(:has([class*=" text-"]), :not(:has([class^="text-"])))) {
+    h1 {
+      font-size: var(--text-h1);
+      font-weight: var(--font-weight-demibold);
+      font-family: var(--font-family);
+      line-height: 1.5;
+    }
+
+    h2 {
+      font-size: var(--text-h2);
+      font-weight: var(--font-weight-demibold);
+      font-family: var(--font-family);
+      line-height: 1.5;
+    }
+
+    h3 {
+      font-size: var(--text-h3);
+      font-weight: var(--font-weight-demibold);
+      font-family: var(--font-family);
+      line-height: 1.5;
+    }
+
+    h4 {
+      font-size: var(--text-h4);
+      font-weight: var(--font-weight-light);
+      font-family: var(--font-family);
+      line-height: 1.5;
+    }
+
+    p {
+      font-size: var(--text-base);
+      font-weight: var(--font-weight-normal);
+      font-family: var(--font-family);
+      line-height: 1.5;
+    }
+
+    label {
+      font-size: var(--text-label);
+      font-weight: var(--font-weight-normal);
+      font-family: var(--font-family);
+      line-height: 1.5;
+    }
+
+    button {
+      font-size: var(--text-button);
+      font-weight: var(--font-weight-medium);
+      font-family: var(--font-family);
+      line-height: 1.5;
+    }
+
+    input {
+      font-size: var(--text-base);
+      font-weight: var(--font-weight-normal);
+      font-family: var(--font-family);
+      line-height: 1.5;
+    }
+
+    nav {
+      font-size: var(--text-navigation);
+      font-weight: var(--font-weight-medium);
+      font-family: var(--font-family);
+      line-height: 1.5;
+    }
+
+    th {
+      font-size: var(--text-table-header);
+      font-weight: var(--font-weight-normal);
+      font-family: var(--font-family);
+      line-height: 1.5;
+    }
+  }
+}
+
+/* Button size variants */
+.btn-large {
+  font-size: var(--text-button-large);
+  font-weight: var(--font-weight-medium);
+  font-family: var(--font-family);
+}
+
+html {
+  font-size: var(--font-size);
+  font-family: var(--font-family);
+}
